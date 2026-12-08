@@ -1,0 +1,12 @@
+{
+  "colors": {
+    "canvas": "#ffffff",
+    "content": "#222222",
+    "muted": "#777777"
+  },
+  "pairs": [
+    {"name": "Body copy", "foreground": "content", "background": "canvas"},
+    {"name": "Muted label", "foreground": "muted", "background": "canvas"},
+    {"name": "Muted heading", "foreground": "muted", "background": "canvas", "size": "large"}
+  ]
+}
